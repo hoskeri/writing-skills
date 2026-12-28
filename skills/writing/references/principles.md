@@ -122,7 +122,11 @@ expectations the reader already holds.
 **Apply it.** Tell the reader what this is and how it is organized near the
 top. Keep sections functionally distinct — if two headings describe the same
 job, merge them. Name headings by what they deliver, not by the writer's
-outline vocabulary (see `context leakage` in `diagnostics.md`). Let the
+outline vocabulary (see `context leakage` in `diagnostics.md`). Do not number
+headings unless the number is part of the content — a step in a procedure, a
+clause the reader will cite. An ordinal implies a sequence the sections may not
+have, and a moved section breaks both the ordinal and every `§n` that pointed at
+it; in Markdown the anchor comes from the heading text anyway. Let the
 reader's mode of use pick the genre (see `genres.md`): learning, doing, looking
 up, and understanding want different shapes.
 

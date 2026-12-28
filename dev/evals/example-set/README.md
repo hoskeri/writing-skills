@@ -23,6 +23,10 @@ Line level (`critique.md`):
 | 12 | `../../sundial-notes/SEARCH.md` | dead link |
 | 13 | ARCHITECTURE §5 "Phase 0" | unearned qualifier + scattered status |
 | 14 | ARCHITECTURE §6 item 1 | resolved item in an open list |
+| 15 | every numbered heading | numbered headings |
+
+`## 0. Framing`, `### 0.1 …`, and `### 1.1 …` carry both their own symptom and
+*numbered headings*.
 
 Set level (`continuity-findings.md`): C1 status drift, C2 scattered status,
 C3 excluded-material leakage, C4 resolved item.

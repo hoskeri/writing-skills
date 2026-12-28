@@ -63,7 +63,11 @@ is the authority map (below).
   deliver, not by generic slots ("Overview," "Details," "Conclusion"). A
   heading that could sit in any document is not doing work, and neither is one
   drawn from the writer's outline ("Framing," "settled"): the heading should
-  describe the content to the reader, not the author's process.
+  describe the content to the reader, not the author's process. Do not number
+  headings unless the number is the citation (steps in a procedure, clauses the
+  reader will quote): in Markdown the anchor comes from the heading text, so an
+  ordinal is a second identifier that drifts when sections move (*Numbered
+  headings*, `diagnostics.md`).
 
 ## Medium: what the reader's device and renderer allow
 

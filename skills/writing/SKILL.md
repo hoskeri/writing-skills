@@ -130,8 +130,12 @@ terms actually given? Are claims if anything *under*-hedged once read cold?
 
 Adjust headings, lists, tables, links, and emphasis last, so they serve the
 content rather than decorate the draft, and fit the medium the reader is in.
-Two rules stand:
+Three rules stand:
 
+- Headings are not numbered unless the number is the content — a step in a
+  procedure, a clause the reader will cite. A heading names what the section
+  delivers; an ordinal implies a sequence the content may not have, and it is
+  not what a Markdown anchor points at.
 - Tables are for genuine multi-dimensional lookup. A table whose cells hold
   prose is usually a nested list, or prose.
 - Emphasis marks the rare thing that must survive skimming. If much is

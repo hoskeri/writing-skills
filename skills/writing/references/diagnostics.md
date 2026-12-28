@@ -154,6 +154,15 @@ table only when the reader genuinely looks things up across two axes.
 the headings make claims about this document specifically? *Fix:* rename to
 what the sections actually deliver.
 
+**Numbered headings.** An ordinal (`## 3. Store`, `### 3.1 …`) whose only job
+is to give cross-references an anchor. The number is a second identifier that
+drifts when sections move, and it implies a sequence the content may not have;
+Markdown derives the link anchor from the heading text, so the ordinal buys
+nothing as a target. *Detect:* any heading whose number is not part of the
+subject. *Fix:* drop the number and name the heading by what it delivers. Keep
+numbering when the number is the citation (a procedure's steps, a
+specification's clauses the reader will quote) or when order is the content.
+
 **Listification.** Bullets used for prose whose items need connective tissue,
 so the reader must reconstruct causality the list erased. *Detect:* read the
 list as sentences — is the order or relation meaningful and missing? *Fix:*

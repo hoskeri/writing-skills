@@ -203,6 +203,14 @@ so durable guidance survives a session instead of living only in the
 conversation. The fixture `dev/evals/example-set/_blueprint.md` carries the
 block.
 
+**v0.5** added *numbered headings* as a symptom under principle 4, and a rule
+that headings are not numbered unless the number is content (a procedure's
+steps, a cited clause). The reason is mechanical: in Markdown/GFM the link
+anchor is derived from the heading text, so an ordinal is a second identifier
+that drifts when sections move and breaks every `§n` that pointed at it — it
+buys nothing as a reference target. Recorded in `principles.md`, `genres.md`,
+and `writing/SKILL.md` step 7, with a planted instance added to the fixture.
+
 ## Open decisions
 
 - Whether to build the linter in the first pass or after the principles
