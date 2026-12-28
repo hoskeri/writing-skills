@@ -190,6 +190,19 @@ model makes density cheap but not presupposed contrast, so the symptoms are not
 suppressed by an expert reader. `writing/SKILL.md` step 4 states that
 asymmetry.
 
+**v0.4** made the blueprint file visible and durable, and scoped when it is
+required. The default path moved from the hidden `<set-root>/.writing/
+blueprint.md` to `<set-root>/_blueprint.md`: the leading underscore keeps it
+out of the built set without hiding it from the repository. A blueprint is now
+*required* for a set of three or more documents, or a pair that can restate a
+shared fact; `writing` and `document-blueprint` both say to look for
+`_blueprint.md` before editing and to build it when missing. The blueprint
+gained a free-form, author-owned **Directives** block for persistent
+instructions, rules, and dated review feedback that are not interview answers,
+so durable guidance survives a session instead of living only in the
+conversation. The fixture `dev/evals/example-set/_blueprint.md` carries the
+block.
+
 ## Open decisions
 
 - Whether to build the linter in the first pass or after the principles

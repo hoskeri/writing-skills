@@ -2,9 +2,10 @@
 
 ## Fillable form
 
-Copy into a file (default `<set-root>/.writing/blueprint.md`) and fill what is
-known. Mark inferred fields with `~` and unknowns with `?`. One blueprint per
-set; repeat the per-document blocks as needed.
+Copy into a file (default `<set-root>/_blueprint.md`) and fill what is known.
+Mark inferred fields with `~` and unknowns with `?`. One blueprint per set;
+repeat the per-document blocks as needed. The *Directives* block is
+free-form and author-owned: leave it open and add to it as work proceeds.
 
 ```markdown
 # Blueprint: <set name>
@@ -29,6 +30,13 @@ set; repeat the per-document blocks as needed.
 ## Persistent instructions
 - Set-wide:          [style, constraints, must-include, must-avoid, tone]
 - [doc]:             [per-document rules; what future edits must keep]
+
+## Directives
+Free-form, author-owned, appended in place. Persistent instructions, rules,
+and running feedback that are *not* interview answers live here and survive
+every later pass. Date feedback so stale entries can be retired.
+- [rule / instruction] — [why, if not obvious]
+- [YYYY-MM-DD] feedback: [what was said]; [applied / open]
 
 ## Authority map
 - [fact / decision]  → owned by [doc]; others link, never restate
@@ -63,6 +71,7 @@ re-orienting months later.
 | Destination | Decide whether a claim is still true; find the authority for a subsystem; resume work without re-reading the code. |
 | Persistent instruction | Reasoning and decisions must survive; density and cross-references are fine. |
 | Persistent instruction | Status must have a single source; other mentions link to it. |
+| Directive | (author-owned, empty at intake) — the place to append later rules and review feedback. |
 | Authority map | `ARCHITECTURE.md` owns the trust boundary and store layout; `SYNC.md` owns the merge rules. **`STATUS.md` owns current status** — every other status mention links to it. |
 | Excluded material | The rejected relay-side search design — working context; the decision may appear, the design narrative must not. |
 | Excluded material | The `v1` / `Phase 0` scoping labels — internal plan vocabulary, not reader content. |

@@ -11,7 +11,7 @@ reader-attention model.
   draft, critique, compress, cold-read, format.
 - [`skills/document-blueprint/`](skills/document-blueprint/) — build the
   writer-side spec for a *set* of documents: reader model, persistent
-  instructions, excluded material, authority map.
+  instructions and free-form directives, excluded material, authority map.
 
 ## Development
 

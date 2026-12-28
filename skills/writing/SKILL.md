@@ -55,11 +55,15 @@ few lines, who the reader is and what they know, came from, and do next. If the
 model is thin and you cannot improve it, say so explicitly before continuing —
 do not proceed on an invented reader.
 
-Then read `document-blueprint` and build (or load) the blueprint for the set:
-the reader model, the persistent instructions, the excluded material, and the
-authority map. One blueprint covers the whole set, with a section per document.
-If the author declines a persisted blueprint, say so explicitly. Inventory the
-set's overlaps here, because they are the authority-map candidates.
+Then read `document-blueprint`. Look for `_blueprint.md` at the set root and
+load it; build one when it is missing for a set of three or more documents (or
+a pair that shares facts). It holds the reader model, the persistent
+instructions, the free-form directives and feedback, the excluded material,
+and the authority map. One blueprint covers the whole set, with a section per
+document. If the author declines a persisted blueprint, say so explicitly.
+Inventory the set's overlaps here, because they are the authority-map
+candidates. When the author gives a durable rule or correction, append it to
+the directives so it survives the session.
 
 Define the genre and the medium too: is this explanation, a how-to, reference,
 or a tutorial, and what does the reader's renderer allow — followable links,

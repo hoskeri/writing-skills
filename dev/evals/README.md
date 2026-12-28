@@ -47,7 +47,7 @@ local-first calendar) with planted symptoms, plus the worked run.
 |---|---|
 | `example-set/docs/` | the input set (four short documents) |
 | `example-set/reader-model.md` | step 1 |
-| `example-set/blueprint.md` | steps 1–2 |
+| `example-set/_blueprint.md` | steps 1–2 |
 | `example-set/critique.md` | step 4, line level |
 | `example-set/continuity-findings.md` | step 4, set level |
 | `example-set/README.md` | the answer key: what was planted, what the run found |

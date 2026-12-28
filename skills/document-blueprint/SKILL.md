@@ -1,6 +1,6 @@
 ---
 name: document-blueprint
-description: "Build and maintain a writer-side blueprint for a set of interrelated documents: the reader model, persistent instructions, material that must not appear, and an authority map that keeps the set consistent. Use at the start of writing or editing any document set (a docs tree, a site, a deck, a book), and re-read it before every revision pass."
+description: "Build and maintain a writer-side blueprint for a set of interrelated documents: the reader model, persistent instructions, material that must not appear, and an authority map that keeps the set consistent. Required for any set of three or more documents. Use at the start of writing or editing a document set (a docs tree, a site, a deck, a book), expect an existing one before editing, and re-read it before every revision pass."
 metadata:
   short-description: Writer-side spec for a document set — reader, rules, exclusions, authority
 ---
@@ -49,6 +49,10 @@ document.
   (via `author-interview`), each mapped to the documents it reads.
 - **Persistent instructions** — set-wide and per-document: conventions,
   constraints, must-include/must-avoid, tone, and rules future edits must keep.
+- **Directives** — the free-form, author-owned block. Durable instructions,
+  rules, and running feedback that are not interview answers live here and
+  survive every later pass. Unlike the structured fields, it is appended to in
+  place, not rebuilt; date feedback entries so stale ones can be retired.
 - **Authority map** — for each fact or decision that appears in more than one
   place, the document that owns it. Also: what each document is authoritative
   for, and what it defers to. This is the anti-drift device.
@@ -74,9 +78,10 @@ example.
 
 The blueprint is built once and read often.
 
-- **Intake → shape.** Run `author-interview`, inventory the set, then draft the
-  blueprint with the author (protocol below). It is the output of the writing
-  skill's steps 1–2.
+- **Intake → shape.** Look for `_blueprint.md` at the set root and load it. If
+  it is absent (or stale) for a set at or above the size threshold, run
+  `author-interview`, inventory the set, then draft the blueprint with the
+  author (protocol below). It is the output of the writing skill's steps 1–2.
 - **Draft.** When a sentence is true and relevant but not for the reader, park
   it in *Excluded material* rather than deleting it or leaking it.
 - **Critique.** Every flagged sentence gets the **doc-or-blueprint test**: does
@@ -84,8 +89,9 @@ The blueprint is built once and read often.
   map* during the continuity pass (`writing` step 4).
 - **Cold-read.** Check the output against the *Excluded material* list: did
   anything leak? Did a given go missing because it was parked here?
-- **Revision, months later.** Read the blueprint first. It is the re-entry
-  point that the reader model and the authority map make possible.
+- **Revision, months later.** Read the blueprint first, including *Directives*
+  — the rules and feedback that accumulated since the last pass. It is the
+  re-entry point that the reader model and the authority map make possible.
 
 ## Protocol — build it with the author
 
@@ -100,24 +106,48 @@ This is a conversation, not a form to fill alone.
    proposed authority map, and the excluded material as a short draft, then ask
    the author to correct it. Correcting a wrong draft is cheaper than answering
    an open question. Name the gaps you cannot fill rather than inventing them.
+   Leave the *Directives* block open: it is the author's to fill.
 4. **Record and proceed.** Persist the blueprint, then hand off to the writing
-   loop. Re-read it at every later pass.
+   loop. Re-read it at every later pass. When the author gives a durable rule
+   or corrects you, write it into *Directives* so it survives the session.
 
 Do not interrogate. Two or three well-chosen questions usually resolve a
 blueprint; the rest is reading.
 
+## When a blueprint is required
+
+Size decides. Write and keep one file when the set has **three or more
+documents**, or when two or more documents can state the same fact (which is
+the anti-drift case even for a pair). This is most docs trees, sites, decks,
+and books.
+
+- **Expect one.** Before editing a set at or above the threshold, look for
+  `_blueprint.md` at the set root. If it is missing, build it before editing —
+  a set large enough to drift has already decided it needs the authority map.
+- **Skip it** only for a single standalone document, or a throwaway artifact;
+  name the reader in one line instead.
+
+The threshold is about set-level risk, not document count for its own sake. A
+single long report is still one document; two short notes that share a status
+fact still need an owner.
+
 ## Persistence and location
 
-The blueprint is a file, by default `<set-root>/.writing/blueprint.md`, so it
-survives sessions and guides future edits. Keep it beside the set it describes,
-not in the writing tool.
+The blueprint is a file, by default `<set-root>/_blueprint.md`, so it survives
+sessions and guides future edits. Keep it beside the set it describes, not in
+the writing tool. The file is visible in the repository but the leading
+underscore marks it as writer-side, so it is never mistaken for a document in
+the set and build tools can exclude it.
 
+- **Directives are free-form and author-owned.** The interview fills the
+  structured fields; the *Directives* block is where persistent instructions,
+  rules, and running feedback accumulate over time. Leave room for it and
+  append to it in place.
 - It is writer-side: decide with the author whether it is committed or
   ignored. Excluded material and private instructions may not belong in a
   public repository.
 - If the author declines a file, keep the blueprint in the working context and
   say so; the failure modes below become more likely.
-- For a throwaway artifact, skip the blueprint and name the reader in one line.
 
 ## Failure modes
 

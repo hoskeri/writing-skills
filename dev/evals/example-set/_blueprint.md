@@ -23,6 +23,14 @@ From `document-blueprint` (writing steps 1–2).
   not reader content.
 - `ARCHITECTURE.md`: cross-cutting only; defer subsystem detail to `SYNC.md`.
 
+## Directives
+
+Free-form, author-owned; appended in place across passes.
+
+- Keep the four documents short; a reader landing on any one is mid-task.
+- [2026-01-06] feedback: the `Phase 0` labels read as internal plan vocabulary;
+  drop them, keep the decisions. Applied.
+
 ## Authority map
 
 | Fact / decision | Owner | Others |

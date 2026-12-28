@@ -1,6 +1,6 @@
 # Continuity findings: Sundial docs
 
-`writing` step 4, against the authority map in `blueprint.md`.
+`writing` step 4, against the authority map in `_blueprint.md`.
 
 ## C1 — Drifted restatement: is the sync engine wired? (high)
 
