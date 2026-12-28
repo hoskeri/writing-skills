@@ -124,9 +124,13 @@ top. Keep sections functionally distinct — if two headings describe the same
 job, merge them. Name headings by what they deliver, not by the writer's
 outline vocabulary (see `context leakage` in `diagnostics.md`). Do not number
 headings unless the number is part of the content — a step in a procedure, a
-clause the reader will cite. An ordinal implies a sequence the sections may not
-have, and a moved section breaks both the ordinal and every `§n` that pointed at
-it; in Markdown the anchor comes from the heading text anyway. Let the
+clause an *outside* reader will cite by number (an RFC section, a statute
+clause, a runbook step). That the set's *own* documents cross-reference `§n` is
+not the test; the renumbering cost is real, but it is the owner's call, so
+surface it rather than assume the numbers. An ordinal otherwise implies a
+sequence the sections may not have, and a moved section breaks both the ordinal
+and every `§n` that pointed at it; in Markdown the anchor comes from the heading
+text anyway. Let the
 reader's mode of use pick the genre (see `genres.md`): learning, doing, looking
 up, and understanding want different shapes.
 

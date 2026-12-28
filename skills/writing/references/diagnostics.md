@@ -160,8 +160,10 @@ drifts when sections move, and it implies a sequence the content may not have;
 Markdown derives the link anchor from the heading text, so the ordinal buys
 nothing as a target. *Detect:* any heading whose number is not part of the
 subject. *Fix:* drop the number and name the heading by what it delivers. Keep
-numbering when the number is the citation (a procedure's steps, a
-specification's clauses the reader will quote) or when order is the content.
+numbering only when an *outside* reader is expected to cite the number — an RFC
+section, a statute clause, a procedure's step — or when the order itself is the
+content. A document set citing its own `§n` is not the test: changing those
+numbers is the owner's call, not the writer's to assume.
 
 **Listification.** Bullets used for prose whose items need connective tissue,
 so the reader must reconstruct causality the list erased. *Detect:* read the

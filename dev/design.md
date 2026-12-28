@@ -211,6 +211,16 @@ that drifts when sections move and breaks every `§n` that pointed at it — it
 buys nothing as a reference target. Recorded in `principles.md`, `genres.md`,
 and `writing/SKILL.md` step 7, with a planted instance added to the fixture.
 
+**v0.6** narrowed the *numbered headings* carve-out to *external* citation.
+Read plainly, v0.5's "unless the number is content (a procedure's steps, a cited
+clause)" licensed keeping a spec's `§n` merely because sibling documents cited
+those numbers. The test is not internal reference churn but whether an outside
+reader is expected to cite the number — an RFC section, a statute clause, a
+runbook step. When only the set's own documents use the numbers, the renumbering
+cost is real but it is the owner's decision: surface it rather than let the
+writer decide silently. Recorded in `principles.md`, `genres.md`,
+`diagnostics.md`, and `writing/SKILL.md` step 7.
+
 ## Open decisions
 
 - Whether to build the linter in the first pass or after the principles

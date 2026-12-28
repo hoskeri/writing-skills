@@ -64,10 +64,12 @@ is the authority map (below).
   heading that could sit in any document is not doing work, and neither is one
   drawn from the writer's outline ("Framing," "settled"): the heading should
   describe the content to the reader, not the author's process. Do not number
-  headings unless the number is the citation (steps in a procedure, clauses the
-  reader will quote): in Markdown the anchor comes from the heading text, so an
-  ordinal is a second identifier that drifts when sections move (*Numbered
-  headings*, `diagnostics.md`).
+  headings unless the number is the citation — an *outside* reader cites it by
+  number (an RFC section, a statute clause, a procedure's step): in Markdown the
+  anchor comes from the heading text, so an ordinal is a second identifier that
+  drifts when sections move (*Numbered headings*, `diagnostics.md`). A document
+  set citing its own `§n` is not grounds to keep the numbers; surface that
+  choice to the owner.
 
 ## Medium: what the reader's device and renderer allow
 

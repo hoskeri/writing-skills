@@ -50,12 +50,14 @@ maintainer. Each finding names the reader cost.
 
 15. **Every numbered heading** (`## 0. Framing` … `## 3. Current state`,
     `## 1. Components` … `## 6. Open questions`) — *numbered headings.* The
-    ordinals are outline numbering, not content: they imply a sequence the
-    sections do not follow, and a moved section invalidates every `§n` that
-    cited it. Markdown derives the anchor from the heading text, so the number
-    is not what a link points at. Drop the numbers and keep the descriptive
-    names. This compounds findings 2, 6, and 8, where the number sits on a
-    heading that is already author-outline vocabulary.
+    ordinals are outline numbering, not content: no outside reader cites these
+    sections by number (they are not RFC clauses, statute sections, or procedure
+    steps the reader will reference), they imply a sequence the sections do not
+    follow, and Markdown derives the anchor from the heading text, so the number
+    is not what a link points at. That the set's own documents cite `§n` is not
+    grounds to keep them. Drop the numbers and keep the descriptive names. This
+    compounds findings 2, 6, and 8, where the number sits on a heading that is
+    already author-outline vocabulary.
 
 ## What held up
 
